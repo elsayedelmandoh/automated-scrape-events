@@ -1,0 +1,24 @@
+scraping https://www.visitqatar.com/intl-en/events-calendar
+  200 1,202,958 bytes in 0.08s
+  20 cards parsed, 10 unique events after de-duplication
+checking the other sites named in the plan
+  Visit Qatar        200 1,202,958 bytes  10 events  parsed
+  ILoveQatar         403     5,304 bytes   0 events  HTTP 403 Forbidden
+  Qatar Calendar     200 1,202,958 bytes   0 events  redirects to visitqatar.com/intl-en/events-calendar
+  Qatar Foundation   200   749,002 bytes   0 events  
+  Qatar University   200   147,667 bytes   0 events  
+
+events written to data/events.json: 10
+rows written to data/events.db: 10
+field completeness over those events:
+  title         10/10
+  venue         10/10
+  description   10/10
+  date_text     10/10
+  start_date    10/10
+  end_date      10/10
+  url           10/10
+  category      10/10
+  lat           10/10
+  lon           10/10
+total 4.40s

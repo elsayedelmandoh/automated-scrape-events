@@ -1,0 +1,141 @@
+{
+  "source": "https://www.visitqatar.com/intl-en/events-calendar",
+  "scraped_at": "2026-12-13T16:47:18+02:00",
+  "year_used_for_undated": 2026,
+  "cards_parsed": 20,
+  "count": 10,
+  "completeness": {
+    "title": 10,
+    "venue": 10,
+    "description": 10,
+    "date_text": 10,
+    "start_date": 10,
+    "end_date": 10,
+    "url": 10,
+    "category": 10,
+    "lat": 10,
+    "lon": 10
+  },
+  "events": [
+    {
+      "title": "Doha Tattoo 2026",
+      "venue": "Katara Cultural Village",
+      "description": "Inspired by global tattoo traditions, the event brings together military bands from around the world for powerful performances celebrating culture, rhythm, and unity.",
+      "date_text": "14 Dec to 17 Dec",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-17",
+      "url": "https://dohatattoo.qa/en/tickets-info",
+      "category": "Show",
+      "lat": 25.36103,
+      "lon": 51.52455
+    },
+    {
+      "title": "FIFA Intercontinental Cup 2026™ Final",
+      "venue": "Ahmed bin Ali Stadium",
+      "description": "Witness the final of the FIFA Intercontinental Cup 2026™, as top clubs compete for the title.",
+      "date_text": "15 Dec",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/qatar-appointed-host-final-three-matches",
+      "category": "Sports",
+      "lat": 25.32963,
+      "lon": 51.34243
+    },
+    {
+      "title": "LEGO® Shows Qatar",
+      "venue": "Place Vendôme Mall",
+      "description": "LEGO® Shows Qatar 2026 returns Dec 16–31 at Place Vendôme Mall, Lusail!",
+      "date_text": "16 Dec to 31 Dec",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-31",
+      "url": "https://visitqatar.com/intl-en/events-calendar/lego-show",
+      "category": "Family",
+      "lat": 25.4041532,
+      "lon": 51.5196399
+    },
+    {
+      "title": "Cairokee Live in Qatar",
+      "venue": "Qatar National Convention Center",
+      "description": "For the first time ever, Cairokee is coming to Doha! Get ready for a night filled with iconic hits, new music, and the signature sound that has shaped alternative music across the Arab world.",
+      "date_text": "17 Dec",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "url": "https://visitqatar.com/intl-en/events-calendar/music-in-qatar/cairokee-live-qatar",
+      "category": "Music",
+      "lat": 25.3205,
+      "lon": 51.43858
+    },
+    {
+      "title": "The Founder’s Sword Camel Racing Festival 2026-2027",
+      "venue": "Al-Shahaniya Camel Racetrack",
+      "description": "Qatar’s premier camel racing festival celebrating heritage, competition and regional pride.",
+      "date_text": "19 Dec to 29 Dec",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-29",
+      "url": "https://www.hejen.qa/portal",
+      "category": "Sports",
+      "lat": 25.4026727,
+      "lon": 51.2037592
+    },
+    {
+      "title": "Doha Outdoors",
+      "venue": "Al Bidda Park",
+      "description": "Make the most of Doha’s winter at Al Bidda Park. Picnic under the open sky, catch a movie, discover family activities and follow the fun from food stops to carnival games.",
+      "date_text": "21 Dec to 28 Dec",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-28",
+      "url": "https://tickets.visitqatar.com/en/doha-outdoors-2026-847877?utm_source=google.com&utm_medium=organic",
+      "category": "Family",
+      "lat": 25.302938212804445,
+      "lon": 51.513767885685425
+    },
+    {
+      "title": "Baraha Cinema",
+      "venue": "Barahat Msheireb - Msheireb Down Town Doha",
+      "description": "Enjoy open-air film screenings, interactive activities and themed dining at Baraha Cinema in Msheireb, for all ages.",
+      "date_text": "24 Dec 2026 to 02 Jan 2027",
+      "start_date": "2026-12-24",
+      "end_date": "2027-01-02",
+      "url": "https://www.msheireb.com",
+      "category": "Family",
+      "lat": 25.28681,
+      "lon": 51.52551
+    },
+    {
+      "title": "Calibre Fest featuring Mahmut Orhan",
+      "venue": "Azure Beach Club",
+      "description": "Calibre Fest presents Mahmut Orhan for a spectacular New Year's Eve event at Azure Beach Doha.",
+      "date_text": "31 Dec",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "url": "https://platinumlist.net/aff/?ref=visitqatar&link=https%3A%2F%2Fdoha.platinumlist.net%2Fevent-tickets%2F110130%2Fcalibre-fest-doha-presents-mahmut-orhan-new-years-eve%2Fcasual-ticket-office%3Fid_event_show%3D6114685&tm_subid1=intlenWEBcontentfragmentEVENTSCALENDARmahmutorhan",
+      "category": "Music",
+      "lat": 25.4351405,
+      "lon": 51.5276496
+    },
+    {
+      "title": "Hosh Msheireb",
+      "venue": "Msheireb Museums",
+      "description": "Experience Qatari heritage at Hosh Msheireb, with authentic hospitality, traditional coffee and cultural performances.",
+      "date_text": "31 Dec 2026 to 30 Jan 2027",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-30",
+      "url": "https://www.msheireb.com",
+      "category": "Family",
+      "lat": 25.28717,
+      "lon": 51.52944
+    },
+    {
+      "title": "Al Ghorrah for Literature and Arts",
+      "venue": "Education City",
+      "description": "Al Ghorrah celebrates the cultural heritage and arts of Arab Islamic civilizations in all their various forms and outputs.",
+      "date_text": "13 Jan 2027 to 16 Jan 2027",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-16",
+      "url": "https://www.qf.org.qa/ar/events/al-ghorrah-for-literature-and-arts",
+      "category": "Art & Culture",
+      "lat": 25.31396,
+      "lon": 51.43736
+    }
+  ]
+}

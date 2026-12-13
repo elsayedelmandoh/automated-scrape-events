@@ -1,0 +1,60 @@
+{
+  "scraped_at": "2026-12-13T16:47:18+02:00",
+  "sites": [
+    {
+      "site": "Visit Qatar",
+      "url": "https://www.visitqatar.com/intl-en/events-calendar",
+      "requested": "https://www.visitqatar.com/intl-en/events-calendar",
+      "final_url": "https://visitqatar.com/intl-en/events-calendar",
+      "status": 200,
+      "bytes": 1202958,
+      "cards": 20,
+      "events": 10,
+      "note": "parsed"
+    },
+    {
+      "site": "ILoveQatar",
+      "url": "https://www.iloveqatar.net/events",
+      "requested": "https://www.iloveqatar.net/events",
+      "final_url": "https://www.iloveqatar.net/events",
+      "status": 403,
+      "bytes": 5304,
+      "cards": 0,
+      "events": 0,
+      "note": "HTTP 403 Forbidden"
+    },
+    {
+      "site": "Qatar Calendar",
+      "url": "https://www.qatarcalendar.com/",
+      "requested": "https://www.qatarcalendar.com/",
+      "final_url": "https://visitqatar.com/intl-en/events-calendar",
+      "status": 200,
+      "bytes": 1202958,
+      "cards": 0,
+      "events": 0,
+      "note": "redirects to visitqatar.com/intl-en/events-calendar"
+    },
+    {
+      "site": "Qatar Foundation",
+      "url": "https://www.qf.org.qa/events",
+      "requested": "https://www.qf.org.qa/events",
+      "final_url": "https://www.qf.org.qa/events",
+      "status": 200,
+      "bytes": 749002,
+      "cards": 0,
+      "events": 0,
+      "note": ""
+    },
+    {
+      "site": "Qatar University",
+      "url": "https://www.qu.edu.qa/events",
+      "requested": "https://www.qu.edu.qa/events",
+      "final_url": "https://www.qu.edu.qa/en-us/events",
+      "status": 200,
+      "bytes": 147667,
+      "cards": 0,
+      "events": 0,
+      "note": ""
+    }
+  ]
+}
