@@ -2,6 +2,10 @@
 
 A scraper that turns Qatar's public event calendars into records a database can hold. It fetches the Visit Qatar calendar, parses every listing on it into a record, de-duplicates, and writes both JSON and a SQLite table. It also checks the four other sites the project plan names and reports what each one gives a plain HTTP fetch.
 
+## Demo
+
+Also on YouTube: [qatar-events-scraper - events scraper demo](https://youtu.be/gp4wdWBM-IU).
+
 ## The result
 
 One run of `python -m scraper.cli` on 13 December 2026, against the five sites the plan names:
